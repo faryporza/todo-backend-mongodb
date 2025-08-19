@@ -1,4 +1,4 @@
-# 📌 Todo Backend (Express + MongoDB + Render)
+# Todo Backend (Express + MongoDB + Render)
 
 API สำหรับจัดการงาน (Todo List) พัฒนาด้วย **Node.js + Express + MongoDB
 (Mongoose)** รองรับการ Deploy บน **Render** และเชื่อมต่อกับ **MongoDB
@@ -31,7 +31,7 @@ Atlas**
 
 ------------------------------------------------------------------------
 
-## ⚙️ การติดตั้ง (Local)
+## การติดตั้ง (Local)
 
 1.  โคลนโปรเจกต์
 
@@ -68,7 +68,7 @@ Atlas**
 
 ------------------------------------------------------------------------
 
-## 🔍 การใช้งาน API
+## การใช้งาน API
 
 ### Health check
 
@@ -104,40 +104,3 @@ Atlas**
     DELETE /todos/:id
 
 ------------------------------------------------------------------------
-
-## ☁️ การ Deploy บน Render
-
-1.  Push โค้ดขึ้น GitHub
-
-    ``` bash
-    git add .
-    git commit -m "initial commit"
-    git push origin main
-    ```
-
-2.  เข้า [Render](https://render.com) → New → Web Service
-
-    -   Build Command: `npm install`\
-    -   Start Command: `npm start`
-
-3.  ตั้งค่า Environment Variables:
-
-    -   `MONGODB_URI` = connection string จาก MongoDB Atlas\
-    -   `CORS_ORIGIN` = `*`
-
-4.  กด Deploy ✅
-
-------------------------------------------------------------------------
-
-## 🛡️ คำแนะนำด้านความปลอดภัย
-
--   ห้าม push ไฟล์ `.env` ขึ้น GitHub (`.gitignore` ต้องมี `.env`)\
--   ตั้งรหัสผ่าน MongoDB ให้ซับซ้อน\
--   ถ้าเป็น production จริง ไม่ควรใช้ `0.0.0.0/0` ใน Atlas ควร whitelist
-    IP ของ Render เท่านั้น
-
-------------------------------------------------------------------------
-
-## 📜 License
-
-MIT
